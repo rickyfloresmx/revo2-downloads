@@ -1,17 +1,17 @@
 <div align="center">
 
-# Revo 2 by Ricky F.
+# Revo 2 by Undermusic
 
 **Reverb + tremolo pedal plug-in for Ableton Live, FL Studio, Logic Pro and more.**
 Plugin de reverb + trémolo para Ableton Live, FL Studio, Logic Pro y más.
 
-[![Download for Mac](https://img.shields.io/badge/Download-macOS-ff8a3d?style=for-the-badge&logo=apple&logoColor=white)](https://github.com/rickyfloresmx/revo2-downloads/releases/latest/download/Revo2-Mac.pkg)
-[![Download for Windows](https://img.shields.io/badge/Download-Windows-ff8a3d?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/rickyfloresmx/revo2-downloads/releases/latest/download/Revo2-Windows.exe)
+[![Download for Mac](https://img.shields.io/badge/Download-macOS-2f8bff?style=for-the-badge&logo=apple&logoColor=white)](https://github.com/rickyfloresmx/revo2-downloads/releases/latest/download/Revo2-Mac.pkg)
+[![Download for Windows](https://img.shields.io/badge/Download-Windows-2f8bff?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/rickyfloresmx/revo2-downloads/releases/latest/download/Revo2-Windows.exe)
 [![Buy](https://img.shields.io/badge/Buy%20license-%2420%20USD-2b2d33?style=for-the-badge)](https://revo2-licencias.rickyfloresmx.workers.dev/buy)
 
-**Version 2.0.0 · Free 7-day trial · Prueba gratis 7 días**
+**Version 2.0.1 · Free 7-day trial · Prueba gratis 7 días**
 
-<img src="images/revo2-black.png" width="440" alt="Revo 2, black finish">&nbsp;&nbsp;<img src="images/revo2-silver.png" width="440" alt="Revo 2, silver finish">
+<img src="images/revo2-black.png" width="520" alt="Revo 2">
 
 </div>
 
@@ -64,4 +64,4 @@ When a new version is out, the plug-in shows an **UPDATE** button. Download it a
 
 ---
 
-<div align="center"><sub>© Ricky F. · Revo 2 is an independent product.</sub></div>
+<div align="center"><sub>© Undermusic · Revo 2 is an independent product.</sub></div>
