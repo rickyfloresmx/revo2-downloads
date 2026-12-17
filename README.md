@@ -9,9 +9,9 @@ Plugin de reverb + trémolo para Ableton Live, FL Studio, Logic Pro y más.
 [![Download for Windows](https://img.shields.io/badge/Download-Windows-2f8bff?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/rickyfloresmx/revo2-downloads/releases/latest/download/Revo2-Windows.exe)
 [![Buy](https://img.shields.io/badge/Buy%20license-%2420%20USD-2b2d33?style=for-the-badge)](https://revo2-licencias.rickyfloresmx.workers.dev/buy)
 
-**Version 2.0.1 · Free 7-day trial · Prueba gratis 7 días**
+**Version 2.0.2 · Free 7-day trial · Prueba gratis 7 días**
 
-<img src="images/revo2-black.png" width="520" alt="Revo 2">
+<img src="images/revo2-black.png" width="760" alt="Revo 2">
 
 </div>
 
